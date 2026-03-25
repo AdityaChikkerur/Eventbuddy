@@ -1,0 +1,26 @@
+[
+  {
+    "keywords": ["hello", "hi", "hey"],
+    "response": "Greetings, traveler! I am EventBuddy AI. How can I assist you with your college events today?"
+  },
+  {
+    "keywords": ["hackathon", "coding", "code"],
+    "response": "We have amazing coding events! Check out the 'Nebula Hackathon'—it's 48 hours of intense coding with a huge prize pool."
+  },
+  {
+    "keywords": ["cultural", "music", "dance", "fest"],
+    "response": "Looking for some fun? 'CyberSynth Fest' is our top cultural event right now featuring electronic music and digital arts."
+  },
+  {
+    "keywords": ["workshop", "learn", "ai", "quantum"],
+    "response": "We offer the 'Quantum AI Workshop' for those looking to expand their knowledge in cutting-edge tech."
+  },
+  {
+    "keywords": ["register", "join", "sign up"],
+    "response": "You can register for any event by clicking the 'Register Now' button on the event cards above!"
+  },
+  {
+    "keywords": ["default"],
+    "response": "I'm not sure about that. Try asking me about 'hackathons', 'cultural fests', 'workshops', or how to 'register'!"
+  }
+]

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-theme-bg text-white font-sans antialiased overflow-x-hidden;
+  }
+}
+
+@layer components {
+  /* Minimal glassmorphism Apple style */
+  .glass-panel {
+    @apply bg-black/60 backdrop-blur-2xl border border-white/5;
+  }
+  
+  .glass-card {
+    @apply bg-[#0C0C0C] backdrop-blur-xl border border-white/[0.08] rounded-[2rem] hover:border-white/20 transition-all duration-500 shadow-2xl;
+  }
+
+  .text-accent-gold {
+    @apply text-theme-gold drop-shadow-[0_0_12px_rgba(245,166,35,0.3)];
+  }
+
+  .text-accent-purple {
+    @apply text-theme-purple drop-shadow-[0_0_12px_rgba(176,38,255,0.3)];
+  }
+}
+
+/* Lenis Recommended CSS */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Custom Scrollbar for non-lenis areas if needed */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: #333; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}

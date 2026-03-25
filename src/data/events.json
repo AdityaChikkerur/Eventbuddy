@@ -1,0 +1,68 @@
+[
+  {
+    "id": "e1",
+    "title": "Quantum AI Hackathon",
+    "college": "Stanford University",
+    "date": "Oct 15, 2026",
+    "category": "Hackathon",
+    "seatsFilled": 85,
+    "description": "A 48-hour intensive hackathon focusing on AI and Web3 technologies. Build the future with top-tier mentors.",
+    "prizes": "$10,000 Total Pool",
+    "image": "/assets/events/hackathon1.jpg"
+  },
+  {
+    "id": "e2",
+    "title": "Cybernetics Workshop",
+    "college": "MIT",
+    "date": "Nov 02, 2026",
+    "category": "Workshop",
+    "seatsFilled": 95,
+    "description": "Deep dive into neural interfaces and robotics hardware programming.",
+    "prizes": "Hardware Kits",
+    "image": "/assets/events/alex-knight-2EJCSULRwC8-unsplash.jpg"
+  },
+  {
+    "id": "e3",
+    "title": "Sambhrama",
+    "college": "BLDE Association",
+    "date": "Sep 28, 2026",
+    "category": "Cultural",
+    "seatsFilled": 40,
+    "description": "Experience the ultimate fusion of electronic music and digital art installations in this overnight college fest.",
+    "prizes": "Exclusive Merch & VIP Passes",
+    "image": "/assets/events/WhatsApp Image 2026-03-25 at 11.50.31.jpeg"
+  },
+  {
+    "id": "e4",
+    "title": "Robotics Showdown",
+    "college": "Georgia Tech",
+    "date": "Dec 10, 2026",
+    "category": "Competition",
+    "seatsFilled": 60,
+    "description": "Autonomous structural fighting robots that clash in our custom space-station arena.",
+    "prizes": "Top Tier Gear",
+    "image": "/assets/events/raka-rahmadani-MHhYgNGLD0c-unsplash.jpg"
+  },
+  {
+    "id": "e5",
+    "title": "Neon Nights Pitch",
+    "college": "Harvard Business School",
+    "date": "Oct 20, 2026",
+    "category": "Startup",
+    "seatsFilled": 70,
+    "description": "Pitch your futuristic startup ideas to top VCs in a cinematic environment.",
+    "prizes": "$50,000 Seed Funding",
+    "image": "/assets/events/WhatsApp Image 2026-03-25 at 13.53.14.jpeg"
+  },
+  {
+    "id": "e6",
+    "title": "EDC Bucketlist Live",
+    "college": "UCLA",
+    "date": "Nov 15, 2026",
+    "category": "Festival",
+    "seatsFilled": 90,
+    "description": "A massive electronic dance music festival right on campus. Don't miss out.",
+    "prizes": "Backstage Access",
+    "image": "/assets/events/%23edc%20%23bucketlist.jpg"
+  }
+]
